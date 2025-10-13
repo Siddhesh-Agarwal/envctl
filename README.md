@@ -10,7 +10,7 @@ Storing and managing environment variables is a messy task.
 ### Via Golang
 
 ```bash
-go install github.com/Siddhesh-Agarwal/envctl
+go install github.com/Siddhesh-Agarwal/envctl@latest
 ```
 
 ### Via Source
